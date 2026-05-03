@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Michroma&display=swap" rel="stylesheet">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Secure Portal</title>
+
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+    height: 100vh;
+    background: url("https://i.ibb.co/93nnCGws/Gemini-Generated-Image-rcz7r7rcz7r7rcz7.png")
+    no-repeat center center/cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    }
+    
+
+    .login-box {
+        background: #bfd3d4d5;
+        backdrop-filter: blur(10px);
+        padding: 40px;
+        border-radius: 20px;
+        width: 350px;
+        text-align: center;
+        color: #000000;
+        box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+    }
+
+    .login-box h1 {
+        margin-bottom: 20px;
+    }
+
+    input {
+        width: 100%;
+        padding: 12px;
+        margin: 10px 0;
+        border: none;
+        border-radius: 10px;
+        outline: none;
+    }
+
+    button {
+        width: 100%;
+        padding: 12px;
+        margin-top: 15px;
+        border: none;
+        border-radius: 10px;
+        background: #000000;
+        color: white;
+        font-size: 16px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    button:hover {
+        background: #000710;
+    }
+
+    #message {
+        margin-top: 15px;
+        font-size: 14px;
+    }
+</style>
+</head>
+
+<body>
+
+<div class="login-box">
+    <h1 style="font-family: 'Michroma', sans-serif;">Project Access</h1>
+    <input type="text" id="username" placeholder="Enter ID">
+    <input type="password" id="password" placeholder="Enter Password">
+    <button onclick="login()">Login</button>
+    <p id="message"></p>
+    <br>
+    <a href="https://youtube.com" style="color: #000000; font-size: 12px; text-decoration: none;">
+    Withdraw Application
+    </a>
+</div>
+
+<script>
+function login() {
+    const user = document.getElementById("username").value;
+    const pass = document.getElementById("password").value;
+
+    const correctUser = "davidshea";
+    const correctPass = "hiraeth";
+
+    if(user === correctUser && pass === correctPass){
+        document.getElementById("message").innerHTML =
+            'Access Granted! <br><br><a href="https://sites.google.com/view/hiraethcorporations/home" target="_blank" style="color:#00ffcc;">Click here to enter</a>';
+    } else {
+        document.getElementById("message").innerHTML = "Incorrect ID or Password";
+    }
+}
+
+document.addEventListener("keydown", e => { if (e.key === "Enter") login(); });
+</script>
+
+</body>
+</html>
