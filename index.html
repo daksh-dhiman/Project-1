@@ -82,7 +82,7 @@
     <button onclick="login()">Login</button>
     <p id="message"></p>
     <br>
-    <a href="https://youtube.com" style="color: #000000; font-size: 12px; text-decoration: none;">
+    <a href="https://www.youtube.com/watch?v=IScoiGeG6os" style="color: #000000; font-size: 12px; text-decoration: none;">
     Withdraw Application
     </a>
 </div>
@@ -96,14 +96,15 @@ function login() {
     const correctPass = "hiraeth";
 
     if(user === correctUser && pass === correctPass){
-        document.getElementById("message").innerHTML =
-            'Access Granted! <br><br><a href="https://sites.google.com/view/hiraethcorporations/home" target="_blank" style="color:#00ffcc;">Click here to enter</a>';
+        window.location.href = "https://sites.google.com/view/hiraethcorporations/home";
     } else {
         document.getElementById("message").innerHTML = "Incorrect ID or Password";
     }
 }
 
-document.addEventListener("keydown", e => { if (e.key === "Enter") login(); });
+document.addEventListener("keydown", e => { 
+    if (e.key === "Enter") login(); 
+});
 </script>
 
 </body>
